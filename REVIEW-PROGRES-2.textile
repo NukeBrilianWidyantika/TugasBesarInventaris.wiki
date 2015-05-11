@@ -1,0 +1,17 @@
+NAMA ANGGOTA : 1. MOH. SYARIFUDDIN HAKIM
+2. MUHAMMAD AZIZ FIKRI
+3. WISNU BAYU AHADIN
+LINK GITHUB	: https://github.com/galihww/TugasBesar.git
+PROGRES KE	: 2
+TOPIK	: Inheritance
+NO	ASPEK PENILAIAN	HASIL
+1.	Terdapat superclass, yaitu Ruangkelas Sesuai
+2	ProsesRkelas sebagai subclass dari Ruangkelas Sesuai
+
+Reviewer
+(Nuke Brilian Widyantika) 
+(201410370311141)
+(Amalia Pradya Paramitha) 
+(201410370311161)
+(Roudla Tul Jannah)
+(201410370311174)
