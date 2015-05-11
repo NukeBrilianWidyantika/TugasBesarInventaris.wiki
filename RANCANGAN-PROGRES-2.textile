@@ -1,0 +1,66 @@
+superclass Model
+String hasil;
+private String nama_ruang;
+private String lokasi_ruang;
+private String fakultas;
+private double panjang_ruang;
+dll
+getNama_ruang()
+getLokasi_ruang() getPanjang_ruang() getLebar_ruang()
+getJml_kursi()
+getJml_pintu()
+dll
+*
+superclass Identitas extends model
+
+Identitas()
+*
+subclass Jml_kon_posRuang extends identitas	
+Int a, b, steker=0, LCD=0, lampu=0, kipas=0, AC=0, CCTV=0
+String hasil	
+Void jml_kondisi_dan_posisi()
+String analisis_kelistrikan()
+String analisis_LCD()
+String analisis_Lampu()
+String analisis_kipas_angin()
+String analisis_AC()
+String analisis_internet()
+String analisis_CCTV()	
+*
+subclass keamananRuang extends identitas
+String hasil	
+Void keamanan()
+String analisis_kekokohan()
+String analisis_kuncipintu_dan_jendela()
+String analisis_keamanan_ruang()
+*
+subclass kebersihanRuang extends identitas
+String hasil	
+Void kebersihan()
+String analisis_sirkulasi_udara()
+String analisis_pencahayaan()
+String analisis_kelembapan()
+String analisi_suhu()	
+*
+subclass kenyamananRuang extends identitas
+String hasil	
+Void kenyamanan()
+String analisis_kebisingan()
+String analisis_bau()
+String analisis_kebocoran()
+String analisis_kerusakan()
+String analisis_keausan()
+*
+subclass kondisiRuang extends identitas
+Void kondisi()
+String hitung_bentuk()
+Double hitung_rasio()
+String analisis_pintu_dan_jendela()
+*
+subclass lingkunganRuang extends identitas
+String hasil	
+Void lingkungan()
+String analisis_kebersihan()
+*
+class tampil
+main()
