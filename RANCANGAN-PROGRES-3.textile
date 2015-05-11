@@ -1,0 +1,38 @@
+CLASS MODEL
+       private String nama_ruang;
+       private String lokasi_ruang;
+       private String fakultas;
+       dll
+
+       set nama_ruang;
+       get nama_ruang;
+       dll
+
+       overloading
+
+
+CLASS SUPER
+       indentitas_ruang_kelas(){
+           statment;
+       }
+
+
+
+CLASS IO (extends super) 
+       identitas();
+       input kondisi(){}
+       input kondisi_sarana_dan_posisi(){}
+       dll
+
+       tampil(){}
+
+
+CLASS CONTROL
+       hitung_luas(){}
+       hitung_rasio(){}
+       hitung_bentuk(){}
+       dll
+
+
+CLASS TAMPIL
+      main(){}
