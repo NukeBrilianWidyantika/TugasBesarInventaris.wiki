@@ -1,7 +1,7 @@
 NAMA ANGGOTA : 1. MOH. SYARIFUDDIN HAKIM
 2. MUHAMMAD AZIZ FIKRI
 3. WISNU BAYU AHADIN
-LINK GITHUB	: https://github.com/galihww/TugasBesar.git
+LINK GITHUB	: https://github.com/Azifi/PBO_Tubesnity.git
 PROGRES KE	: 2
 TOPIK	: Inheritance
 NO	ASPEK PENILAIAN	HASIL
