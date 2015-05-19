@@ -1,0 +1,36 @@
+CLASS MODEL
+private nama_ruang;
+private lokasi_ruang;
+dll
+
+set nama_ruang(){}
+get nama_ruang(){}
+set lokasi_ruang(){}
+get lokasi_ruang(){}
+dll
+
+konstruktor(){}
+overload(){}
+
+
+CLASS SUPER
+abstract identitas();
+
+
+CLASS INTERFACE
+kondisi_ruang_kelas();
+jumlah_kondisi_dan_posisi_sarana();
+lingkungan_ruang_kelas();
+dll
+
+
+CLASS IO
+berisi input output
+
+
+CLASS CONTROL
+berisi proses
+
+
+CLASS TAMPIL
+berisi main
