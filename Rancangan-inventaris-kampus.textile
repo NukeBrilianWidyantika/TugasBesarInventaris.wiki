@@ -1,0 +1,259 @@
+DIAGRAM :+1: 
+![tugas](https://amaliapradya.files.wordpress.com/2015/06/diagram-tb.png)
+
+INVENTARIS_KAMPUS
+1.	Prep Code
+a.	Class Model
+•	Deklarasi String untuk nama ruang
+•	Deklarasi string untuk lokasi ruang
+•	Deklarasi string fakultas
+•	Deklarasi double untuk panjang ruang
+•	Deklarasi double untuk lebar ruang
+•	Deklarasi int untuk jumlah kursi
+•	Deklarasi int untuk jumlah pintu
+•	Deklarasi int untuk jumlah jendela
+•	Deklarasi int untuk jumlah steker
+•	Deklarasi string kondisi steker
+•	Deklarasi string posisi steker
+•	Deklarasi int jumlah baik steker
+•	Deklarasi int jumlah posisi steker
+•	Deklarasi int untuk kabel LCD
+•	Deklarasi string untuk kondisi kabel LCD
+•	Deklarasi string untuk posisi kabel LCD
+•	Deklarasi int jumlah baik LCD
+•	Deklarasi int jumlah posisi LCD
+•	Deklarasi int jumlah lampu
+•	Deklarasi string kondisi lampu
+•	Deklarasi string posisi lampu
+•	Deklarasi int jumlah baik lampu
+•	Deklarasi int jumlah posisi lampu
+•	Deklarasi int jumlah kipas
+•	Deklarasi string kondisi kipas
+•	Deklarasi string posisi kipas
+•	Deklarasi int jumlah baik kipas
+•	Deklarasi int jumlah posisi kipas
+•	Deklarasi int jumlah AC
+•	Deklarasi string kondisi AC
+•	Deklarasi string untuk posisi AC
+•	Deklarasi int untuk jumlah baik AC
+•	Deklarasi int untuk jumlah posisi AC
+•	Deklarasi string untuk login
+•	Deklarasi string untuk SSID
+•	Deklarasi int untuk jumlah CCTV
+•	Deklarasi string kondisi CCTV
+•	Deklarasi string posisi CCTV
+•	Deklarasi int untuk jumlah baik CCTV
+•	Deklarasi int untuk jumlah posisi CCTV
+•	Deklarasi string untuk kondisi lantai
+•	Deklarasi string untuk kondisi dinding
+•	Deklarasi string untuk kondisi atap
+•	Deklarasi string untuk kondisi pintu
+•	Deklarasi string untuk kondisi jendela
+•	Deklarasi string untuk kondisi kaca jendela
+•	Deklarasi string untuk sirkulasi udara
+•	Deklarasi double untuk nilai pencahayaan
+•	Deklarasi double untuk kelembapan
+•	Deklarasi double untuk suhu
+•	Deklarasi string untuk kebisingan
+•	Deklarasi string untuk bau
+•	Deklarasi string untuk kebocoran
+•	Deklarasi string untuk kerusakan
+•	Deklarasi string untuk keausan
+•	Deklarasi string untuk kekokohan
+•	Deklarasi int untuk jumlah kunci pintu
+•	Deklarasi int untuk jumlah kunci jendela
+•	Deklarasi string untuk bahaya
+b.	Abstract Class Super
+•	Method identitas ruang kelas yang masih berupa abstract
+c.	Interface Class Interface
+•	Method kondisi_ruang untuk dimplements ke class IO
+•	Method jumlah_kondisi_dan_posisi_sarana untuk diimplements ke class IO
+•	Method lingkungan_ruang_kelas untuk diimplements ke class IO
+•	Method kebersihan_ruang_kelas untuk diimplements ke class IO
+•	Method kenyamanan_ruang_kelas untuk diimplements ke class IO
+•	Methos keamanan_ruang_kelas untuk diimplements ke class IO
+d.	Class Inventaris kampus
+•	Berisikan sebuah method main untuk output-an
+e.	Class IO meng-extends Super class dan implements Interface class
+•	Method : IO(JTextField nama, JTextField lokasi, JTextField fakultas)
+Sebuah konstraktor untuk nama ruang, lokasi ruang, fakultas dari object class model
+•	Method : IO(JTextField panjang, JTextField lebar, JTextField kursi, JTextField pintu, JTextField jendela)
+Sebuah kosntruktor untuk panjang, lebar, kursi, pintu, jendela dari object class model
+•	Method : identitas ruang_kelas()
+Meng-override dari abstract class super.
+Membuat object dari class inventaris kampus untuk menampilkan output-an dari method identitas ruang kelas yang merupakan turunan dari class super
+Menampilkan inputan nama ruang, lokasi ruang, dan fakultas
+•	Method : kondisi_ruang()
+Mengimplements dari interface class interface
+•	Method : jumlah_kondisi_dan_posisi_sarana()
+Mengimplements dari interface class interface
+•	Method : lingkungan_ruang_kelas()
+Mengimplements dari interface class interface
+•	Method : kebersihan_ruang_kelas()
+Mengimplements dari interface class interface
+•	Method : kenyamanan_ruang_kelas()
+Mengimplements dari interface class interface
+•	Method : keamanan_ruang_kelas()
+Mengimplements dari interface class interface
+•	Method : tampil()
+Untuk menampilkan output-an
+•	getModel untuk menampilkan inputan, dengan nilai kembalian dari object class model
+f.	Class Control
+•	InventarisKampus ambil = new InventarisKampus()
+Sebuah object dari class InventarisKampus
+•	Model call1 = new Model()
+Sebuah object dari class Model
+•	Deklarasi tipe data Model
+•	Deklarasi tipe data int untuk LCD = 0, AC = 0, lampu = 0, kipas = 0, steker = 0, CCTV = 0
+•	Method : double hitung_luas()
+Menghitung nilai luas dari panjang ruang dikali lebar ruang
+•	Method : String hitung_bentuk()
+Jika nilai panjang ruang sama dengan lebar ruang maka ruangan tidak sesuai
+Jika nilai panjang ruang tidak sama dengan lebar ruang maka ruangan sesuai
+•	Method : double hitung_rasio()
+Menghitung nilai rasio dari hasil luas dibagi dengan jumlah kursi
+•	Method : string analisis_pintu_dan_jendela()
+Jika jumlah kursi lebih besar sama dengan 2 maka sesuai
+Jika jumlah kursi tidak lebih besar sama dengan 2 maka tidak sesuai
+•	Method : string analisis_kelistrikan()
+Jika posisi steker dipojok ruang dan dekat dosen, jumlah steker lebih besar sama dengan 4 dan steker sama dengan 4 maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_lampu()
+Jika jumlah lampu lebih besar sama dengan 18 dan lampu sama dengan 18 dan posisi lampu “a”, maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_kipas_angin()
+Jika jumlah kipas lebih besar sama dengan 2 dan kipas sama dengan  2 dan posisi kipas “a”, maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_AC()
+Jika jumlah AC lebih besar sama dengan 1 dan AC lebih besar sama dengan 1 dan posisi AC “a” atau “b”, maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_internet()
+Jika SSID “a” dan login “baik” maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : analisis_CCTV()
+Jika jumlah CCTV sama dengan 2 dan posisi CCTV “a”, maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_kebersihan()
+Jika kondisi lantai “bersih”, kondisi dinding “bersih”, kondisi atap “bersih”, kondisi pintu “bersih”, kondisi jendela “bersih” maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis pencahayaan()
+Jika nilai pencahayaan lebih dari sama dengan 250 dan nilai pencahayaan kurang dari sama dengan 350 maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_kelembapan()
+Jika kelembapan lebih dari sama dengan 70 dan kurang dari sama dengan 80 maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_suhu()
+Jika kelembapan lebih besar sama dengan 25 dan kurang dari sama dengan 35 maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_bau()
+Jika bau “tidak” maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_kebocoran()
+Jika kebocoran “tidak” maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_kerusakan()
+Jika kerusakan “tidak” maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_kekokohan()
+Jika kekokohan “kokoh” maka sesuai
+Jika tidak maka tidak sesuai
+•	Method : string analisis_kuncipintu_dan_jendela()
+Jika jumlah kunci pintu tidak sama dengan 0 dan jumlah kunci jendela tidak sama dengan 0 maka sesuai
+Jika sebaliknya maka tidak sesuai
+•	Method : string analisis_keamanan_ruang()
+Jika bahaya “aman” maka sesuai
+Jika tidak maka tidak sesuai
+g.	Class Koneksi
+•	Deklarasi Connection conn = null
+•	Deklarasi Statement st = null
+•	Deklarasi String untuk url = “"jdbc:mysql://localhost:3306/tugas"
+•	Deklarasi String untuk user = “root”
+•	Deklarasi String untuk pass = “ ”
+•	Konstraktor class koneksi
+•	Method : int Insert(Model m)
+Untuk menginputkan data
+•	Method : int Delete (Model m)
+Untuk membuat tombol Hapus
+•	Method : int Update (Model m)
+Untuk membuat tombol Baru
+•	Method : closeConnection()
+Untuk menutup koneksi
+
+***
+
+2.	Test Code
+a.	Class Model berisi enkapsulasi dengan berbagai tipe data
+b.	Membuat sebuah int, dan string oleh pengguna dengan hasil yang berupa double
+c.	Membuat sebuah string (inputan kondisi steker, dll)
+d.	Membuat sebuah int (inputan panjang ruang, dll)
+e.	Untuk segala inputan yang akan dilakukan oleh user, akan diproses oleh control class
+f.	Ada proses analisis kelistrikan, kenyamanan, keamanan, dll
+g.	Class koneksi untuk mengoneksi ke database yang sudah dibuat
+h.	Segala yang diinputkan oleh user akan tersimpan ke database
+i.	Untuk hasil output menggunakan GUI
+
+***
+
+INVENTARIS_FORM
+1.	Prep Code
+a.	InventarisKampus
+•	Deklarasi int untuk nilai jumlah steker, jml LCD, jumlah lampu, jumlah kipas, jumlah AC, jumlah CCTV
+•	Deklarasi int untuk posisi steker, posisi LCD, posisi lampu, posisi kipas, posisi CCTV
+•	Deklarasi int untuk posisi baik steker, posisi baik LCD, posisi baik lampu, posisi baik kipas, posisi baik CCTV
+•	Deklarasi String untuk login
+•	Deklarasi String untuk lingkungan lantai, lingkungan dinding, lingkungan atap, lingkungan pintu, lingkungan jendela, lingkungan kaca jendela
+•	Deklarasi String kenyamanan kebisingan, kenyamanan bau, kenyamanan_kebocoran, kenyamanan_kerusakan, kenyamanan_keausan
+•	Deklarasi String untuk keamanan kokoh, keamanan bahaya, sirkulasi udara
+•	Deklarasi List<Model> inventaris = new ArrayList<Model>
+•	Deklarasi int currentRow = 0
+•	Konstruktor inventaris kampus class
+•	Method koneksi
+Mengoneksi kan ke database 
+•	Method button 
+Untuk segala tombol hapus, edit, lihat data, baru, next, plus, previous, reset
+•	Method radiobutton
+•	Method previous_next
+•	Method slider1
+•	Method slider2
+•	Method slider3
+•	Method jml_posisi
+Untuk memproses segala yang diinputkan user
+•	Method jml_baik
+Untuk memproses segala yang diinputkan user
+•	Method jml_plus
+Untuk memproses segala yang diinputkan user
+•	Method tampilkandata()
+Menampilkan data yang sudah diinputkan
+•	Method loadData()
+•	Method bindData()
+•	Method atur(private void atur(JTable lihat, int lebar[])
+Untuk mengatur ukuran tabel
+•	Method tampilmodel
+•	Method btnnextActionPerformed(java.awt.event.ActionEvent evt)
+Untuk tombol next
+•	Method btnnewActionPerformed(java.awt.event.ActionEvent evt)
+Untuk tombol baru
+•	Method btnlihatdataActionPerformed(java.awt.event.ActionEvent evt)
+Untuk tombol lihat data
+•	Method btndeleteActionPerformed(java.awt.event.ActionEvent evt)
+Untuk tombol hapus
+•	Method btnresetActionPerformed(java.awt.event.ActionEvent evt)
+Untuk tombol reset
+•	Method btnpreviousActionPerformed(java.awt.event.ActionEvent evt)
+Untuk tombol “>>”
+•	Method btnplusActionPerformed(java.awt.event.ActionEvent evt)
+Untuk menambah inputan yang diinginkan user
+•	Method cbsteker3ActionPerformed(java.awt.event.ActionEvent evt)
+•	Method btneditActionPerformed(java.awt.event.ActionEvent evt)
+Untuk tombol edit
+•	Main()
+•	Method run()
+
+***
+
+2.	Test Code
+a.	Menggunakan radiobutton untuk pilihan, misalnya jumlah steker, posisi steker, dan kondisi, dll
+b.	Pengguna menginputkan data
+c.	Data disimpan ke database yang sudah ada
+d.	Inputan dari pengguna diproses untuk menghasilkan data yang sesuai
+
